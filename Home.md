@@ -14,7 +14,6 @@ PathFlowAI is used for both classification and segmentation tasks on the patch l
 
 Here are the core steps for running a successful WSI deep learning analysis:
 1. Preprocessing the data.
-2. Training the model.
-3. Making predictions.
-4. Visualizing the results.
-5. Model interpretations and embeddings.
+2. Training the model and making predictions.
+3. Visualizing the results.
+4. Model interpretations and embeddings.
