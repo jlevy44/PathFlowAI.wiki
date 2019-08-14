@@ -17,3 +17,5 @@ Here are the core steps for running a successful WSI deep learning analysis:
 2. Training the model and making predictions.
 3. Visualizing the results.
 4. Model interpretations and embeddings.
+
+When you are reading this guide, please consult some of the PathFlowAI figures in the README to reinforce the concepts discussed. Let's begin...
