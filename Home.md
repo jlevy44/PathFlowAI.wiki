@@ -1,8 +1,8 @@
 Welcome to the PathFlowAI wiki!
 
-Levy,J. et al. (2019) PathFlowAI: A Convenient High-Throughput Workflow for Preprocessing, Deep Learning Analytics and Interpretation in Digital Pathology. medRxiv, 19003897.
+Levy, J., Salas, L. A., Christensen, B. C., Sriharan, A., & Vaickus, L. J. (2020). PathFlowAI: A High-Throughput Workflow for Preprocessing, Deep Learning and Interpretation in Digital Pathology. Pacific Symposium on Biocomputing, 25, 403–414. https://doi.org/10.1101/19003897
 
-Manuscript URL: https://www.medrxiv.org/content/10.1101/19003897v1
+Manuscript URL: Published in the Proceedings of the Pacific Symposium for Biocomputing 2020, Manuscript: https://psb.stanford.edu/psb-online/proceedings/psb20/Levy.pdf
 
 PathFlowAI is a preprocessing and deep learning analytics workflow for histopathology images (Whole slide images, WSI). 
 
